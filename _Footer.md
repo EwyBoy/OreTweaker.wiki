@@ -1,1 +1,1 @@
-Created by Ewy - License MIT 
+Created by Ewy - [License MIT](https://github.com/EwyBoy/OreTweaker/blob/master/LICENSE.txt) 
