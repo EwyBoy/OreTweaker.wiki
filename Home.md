@@ -2,17 +2,38 @@
 
 Here you will be able to find information on how to configure and use the mod for the best possible experience.
 
-### Pages:
+### Wiki Pages
+
+--------------------------------------------------------------------------------------------------------
+
 #### Intro
+
 * [Home](https://github.com/EwyBoy/OreTweaker/wiki)
 * [Getting Started](https://github.com/EwyBoy/OreTweaker/wiki/Getting-Started)
-#### Configuring  
+
+--------------------------------------------------------------------------------------------------------
+
+#### Information
+
+* [Templates](https://github.com/EwyBoy/OreTweaker/wiki/Templates)
+* [Default Values](https://github.com/EwyBoy/OreTweaker/wiki/Default-Values)
+
+--------------------------------------------------------------------------------------------------------
+
+#### Configuring
+
 * [Disabling Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Disabling-Ore-Generation)
 * [Tweaking Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Tweaking-Ore-Generation)
 * [Custom Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation)
+
+--------------------------------------------------------------------------------------------------------
+
 #### Debugging
+
 * [Validating JSON File](https://github.com/EwyBoy/OreTweaker/wiki/Validating-JSON-File)
 * [Debugging](https://github.com/EwyBoy/OreTweaker/wiki/Debugging)
+
+--------------------------------------------------------------------------------------------------------
 
 ## Ore Tweaker
 Ore Tweaker is a tool that lets you control a lot of aspects when it comes to ore generation in Minecraft.
