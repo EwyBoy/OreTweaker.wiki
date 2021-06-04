@@ -5,11 +5,14 @@
 * [Home](https://github.com/EwyBoy/OreTweaker/wiki)
 * [Getting Started](https://github.com/EwyBoy/OreTweaker/wiki/Getting-Started)
 
+--------------------------------------------------------------------------------------------------------
 
 #### Information
 
 * [Templates](https://github.com/EwyBoy/OreTweaker/wiki/Templates)
 * [Default Values](https://github.com/EwyBoy/OreTweaker/wiki/Default-Values)
+
+--------------------------------------------------------------------------------------------------------
 
 #### Configuring
 
@@ -17,10 +20,14 @@
 * [Tweaking Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Tweaking-Ore-Generation)
 * [Custom Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation)
 
+--------------------------------------------------------------------------------------------------------
+
 #### Debugging
 
 * [Validating JSON File](https://github.com/EwyBoy/OreTweaker/wiki/Validating-JSON-File)
 * [Debugging](https://github.com/EwyBoy/OreTweaker/wiki/Debugging)
+
+--------------------------------------------------------------------------------------------------------
 
 ## Supported Versions
 
