@@ -1,4 +1,4 @@
-### Pages:
+### Pages
 #### Intro
 * [Home]()
 * [Getting Started]()
