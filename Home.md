@@ -14,7 +14,7 @@ Here you will be able to find information on how to configure and use the mod fo
 * [Validating JSON File](https://github.com/EwyBoy/OreTweaker/wiki/Validating-JSON-File)
 * [Debugging](https://github.com/EwyBoy/OreTweaker/wiki/Debugging)
 
-### Ore Tweaker
+## Ore Tweaker
 Ore Tweaker is a tool that lets you control a lot of aspects when it comes to ore generation in Minecraft.
 
 #### Features:
