@@ -4,15 +4,15 @@ Here you will be able to find information on how to configure and use the mod fo
 
 ### Pages:
 #### Intro
-* [Home]()
-* [Getting Started]()
+* [Home](https://github.com/EwyBoy/OreTweaker/wiki)
+* [Getting Started](https://github.com/EwyBoy/OreTweaker/wiki/Getting-Started)
 #### Configuring  
-* [Disabling Ore Generation]()
-* [Tweaking Ore Generation]()
-* [Custom Ore Generation]()
+* [Disabling Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Disabling-Ore-Generation)
+* [Tweaking Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Tweaking-Ore-Generation)
+* [Custom Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation)
 #### Debugging
-* [Validating JSON File]()
-* [Debugging]()
+* [Validating JSON File](https://github.com/EwyBoy/OreTweaker/wiki/Validating-JSON-File)
+* [Debugging](https://github.com/EwyBoy/OreTweaker/wiki/Debugging)
 
 ### Ore Tweaker
 Ore Tweaker is a tool that lets you control a lot of aspects when it comes to ore generation in Minecraft.
@@ -30,7 +30,7 @@ World Stripper is a utility mod that allows you to strip away the terrain to vie
 
 |    Version   |      Supported     |
 | ------------ | ------------------ |
-| 1.16.5-2.x.x | :white_check_mark: |
+| 1.16.5-2.x.x | :green_check_mark: |
 | 1.12.x-1.x.x | :x:                |
 | 1.11.x-1.x.x | :x:                |
 | 1.10.x-1.x.x | :x:                |
