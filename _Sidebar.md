@@ -1,3 +1,15 @@
+### Pages:
+#### Intro
+* [Home]()
+* [Getting Started]()
+#### Configuring  
+* [Disabling Ore Generation]()
+* [Tweaking Ore Generation]()
+* [Custom Ore Generation]()
+#### Debugging
+* [Validating JSON File]()
+* [Debugging]()
+
 ## Supported Versions
 
 |    Version   |      Supported     |
