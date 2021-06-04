@@ -25,3 +25,5 @@ World Stripper is a utility mod that allows you to strip away the terrain to vie
 |  1.9.x-1.x.x | :x:                |
 |  1.8.x-1.x.x | :x:                |
 |  1.7.x-1.x.x | :x:                |
+
+Versions marked with :x: is no longer supported. Help to configure these version will not be provided.
