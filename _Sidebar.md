@@ -1,12 +1,24 @@
 ### Pages
+
 #### Intro
+
 * [Home](https://github.com/EwyBoy/OreTweaker/wiki)
 * [Getting Started](https://github.com/EwyBoy/OreTweaker/wiki/Getting-Started)
+
+
+#### Information
+
+* [Templates](https://github.com/EwyBoy/OreTweaker/wiki/Templates)
+* [Default Values](https://github.com/EwyBoy/OreTweaker/wiki/Default-Values)
+
 #### Configuring
+
 * [Disabling Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Disabling-Ore-Generation)
 * [Tweaking Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Tweaking-Ore-Generation)
 * [Custom Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation)
+
 #### Debugging
+
 * [Validating JSON File](https://github.com/EwyBoy/OreTweaker/wiki/Validating-JSON-File)
 * [Debugging](https://github.com/EwyBoy/OreTweaker/wiki/Debugging)
 
@@ -22,4 +34,4 @@
 |  1.8.x-1.x.x | :x:                |
 |  1.7.x-1.x.x | :x:                |
 
-Versions marked with :x: is no longer supported. Help configuring these version will not be provided.
+Versions marked with :x: is no longer supported. Help to configure these version will not be provided.
