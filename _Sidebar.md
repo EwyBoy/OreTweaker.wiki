@@ -21,3 +21,5 @@
 |  1.9.x-1.x.x | :x:                |
 |  1.8.x-1.x.x | :x:                |
 |  1.7.x-1.x.x | :x:                |
+
+Versions marked with :x: is no longer supported.
