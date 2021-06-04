@@ -1,14 +1,14 @@
 ### Pages
 #### Intro
-* [Home]()
-* [Getting Started]()
-#### Configuring  
-* [Disabling Ore Generation]()
-* [Tweaking Ore Generation]()
-* [Custom Ore Generation]()
+* [Home](https://github.com/EwyBoy/OreTweaker/wiki)
+* [Getting Started](https://github.com/EwyBoy/OreTweaker/wiki/Getting-Started)
+#### Configuring
+* [Disabling Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Disabling-Ore-Generation)
+* [Tweaking Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Tweaking-Ore-Generation)
+* [Custom Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation)
 #### Debugging
-* [Validating JSON File]()
-* [Debugging]()
+* [Validating JSON File](https://github.com/EwyBoy/OreTweaker/wiki/Validating-JSON-File)
+* [Debugging](https://github.com/EwyBoy/OreTweaker/wiki/Debugging)
 
 ## Supported Versions
 
