@@ -10,6 +10,9 @@ Ore Tweaker is a tool that lets you control a lot of aspects when it comes to or
 2. Tweak ores from Minecraft and various other mods.
 3. Make any block generate as an ore.
 
+#### [Discord](http://discord.gg/eAsSV8dXX2):
+If you run into any problems while using Ore Tweaker or need help, you can ask me personally here in my [Discord](http://discord.gg/eAsSV8dXX2).
+
 #### Tips:
 For the best debug experience while using Ore Tweaker I recommend using the mod [World-Stripper](https://www.curseforge.com/minecraft/mc-mods/world-stripper).
 World Stripper is a utility mod that allows you to strip away the terrain to view the underground world generation. The mod is small and lightweight and made with performance in mind. The mod clears away terrain fast even on slow computers. Super useful if you're a pack developer and need to test world gen for your pack, or you just can't seem to find the ores you're looking for. Pretty much a must have tool for all map-makers, pack-makers and developers.
