@@ -15,4 +15,4 @@
 | `biomeBlacklist` | List of forbidden biome names where the ore cannot generate **[Choose either blacklist or whitelist or none of them]** | :heavy_check_mark: |
 | `biomeWhitelist` | List of allowed biome names where the ore can generate **[Prioritized above blacklist]** | :heavy_check_mark: |
 
-![img.png](img.png)
+![img](https://i.imgur.com/83AT7Ah.png)
