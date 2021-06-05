@@ -53,7 +53,7 @@ The example below will first disable both coal and iron ores normal world-genera
 * Iron ores will now only spawn between y-52 and y-74 in veins up to 12 block large. The world-generator will attempt to spawn these veins 14 times per chunk. Iron will no longer generate in Swamps or Jungles.
 
 
-### Multiple spawns for same ore
+## Multiple spawns for same ore
 You can add multiple spawns for the same ore. In this case iron will spawn in huge veins in mountains, small veins inside desert sandstone and fairly normally in the rest of the world.
 ```json
 {
