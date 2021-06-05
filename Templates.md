@@ -10,7 +10,7 @@ Make sure to read the section about [how to validate your json file](https://git
 
 
 ### Summary
-Mix, combine, use as reference just make sure you don't mess up the syntax and name the file:`oretweaker.json`.
+Mix, combine, use as reference just make sure you don't mess up the syntax and name the file: `oretweaker.json`.
 
 ## Templates:
 * [default.json](https://github.com/EwyBoy/OreTweaker/wiki/Default-Values#default-file)
