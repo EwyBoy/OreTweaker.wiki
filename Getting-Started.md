@@ -1,5 +1,10 @@
 ## Configuration:
 
+### Check out these chapters for information on specific topics
+* [Disabling Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Disabling-Ore-Generation)
+* [Tweaking Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Tweaking-Ore-Generation)
+* [Custom Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation)
+
 ### Understanding the json
 
 #### Values:
