@@ -6,12 +6,12 @@ Here you will be able to find information on how to configure and use the mod fo
 Ore Tweaker is a tool that lets you control a lot of aspects when it comes to ore generation in Minecraft.
 
 #### Features:
-1. Disable ores from Minecraft and various other mods.
-2. Tweak ores from Minecraft and various other mods.
-3. Make any block generate as an ore.
+1. [Disable](https://github.com/EwyBoy/OreTweaker/wiki/Disabling-Ore-Generation) ores from Minecraft and various other mods.
+2. [Tweak](https://github.com/EwyBoy/OreTweaker/wiki/Tweaking-Ore-Generation) ores from Minecraft and various other mods.
+3. [Make](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation) any block generate as an ore.
 
 #### [Discord](http://discord.gg/eAsSV8dXX2):
-If you run into any problems while using Ore Tweaker or need help, check out the debugging page first, and if you can't resolve your problem ask me personally here in my [Discord](http://discord.gg/eAsSV8dXX2).
+If you run into any problems while using Ore Tweaker or need help, check out the [debugging page](https://github.com/EwyBoy/OreTweaker/wiki/Debugging) first, and if you can't resolve your problem ask me personally here in my [Discord](http://discord.gg/eAsSV8dXX2).
 
 #### Tips:
 For the best debug experience while using Ore Tweaker I recommend using the mod [World-Stripper](https://www.curseforge.com/minecraft/mc-mods/world-stripper).
