@@ -38,3 +38,6 @@ The example below will completely remove all iron and coal ores from spawning.
 }
 ```
 __Both examples above will work the same. Choose the one you like.__
+
+## Disable everything
+To disable everything check out the `remove_everything.json` [template](https://github.com/EwyBoy/OreTweaker/wiki/Templates).
