@@ -27,6 +27,7 @@ The example below will add very rare bone block veins spawning close to bedrock.
   ]
 }
 ```
+![img](https://i.imgur.com/6zvfE2u.png)
 
 The example below will add huge lava pools to the surface of desert biomes.
 ```json
@@ -45,6 +46,7 @@ The example below will add huge lava pools to the surface of desert biomes.
   ]
 }
 ```
+![img](https://i.imgur.com/3MMO0Wm.png)
 
 The example below will add glass blocks spawning in oak trees.
 ```json
@@ -63,6 +65,7 @@ The example below will add glass blocks spawning in oak trees.
   ]
 }
 ```
+![img](https://i.imgur.com/NGSn9sP.png)
 
 The example below will add emerald blocks generating in **The End**. Since there is only `end_stone` spawning naturally in **The End** there is no need for a biome filter.
 ```json
@@ -81,6 +84,8 @@ The example below will add emerald blocks generating in **The End**. Since there
   ]
 }
 ```
+![img](https://i.imgur.com/gSVrmpi.png)
+
 
 The example below will add multiple ore blocks generating around the **The End** platform. Uses a biome filter cause air blocks are found everywhere.
 
