@@ -15,6 +15,8 @@
 | `biomeBlacklist` | List of forbidden biome names where the ore cannot generate **[Choose either blacklist or whitelist or none of them]** | :heavy_check_mark: |
 | `biomeWhitelist` | List of allowed biome names where the ore can generate **[Prioritized above blacklist]** | :heavy_check_mark: |
 
+
+### Example of how the `oretweaker.json` file can look like.
 ```json
 {
   "oreConfig": [
