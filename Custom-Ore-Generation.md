@@ -9,26 +9,8 @@ Ore Tweaker has the option to let you add your own custom ores spawn in the worl
 Tweaking ore-generation is fairly easy and can be done by adding entries in the `oretweaker.json` file.
 
 #### Example:
-The example below will add huge lava pools to the surface of desert biomes.
-```json
-{
-  "oreConfig": [
-    {
-      "ore": "minecraft:lava",
-      "filler": "minecraft:sand",
-      "minY": 56,
-      "maxY": 64,
-      "maxVeinSize": 64,
-      "spawnRate": 10.0,
-      "biomeBlacklist": [],
-      "biomeWhitelist": ["desert"]
-    }
-  ]
-}
-```
-* Coal ores will now only spawn between y-32 and y-96 in veins up to 22 block large. The world-generator will attempt to spawn these veins 16 times per chunk.
 
-
+The example below will add very rare bone block veins spawning close to bedrock.
 ```json
 {
   "oreConfig": [
@@ -46,6 +28,25 @@ The example below will add huge lava pools to the surface of desert biomes.
 }
 ```
 
+The example below will add huge lava pools to the surface of desert biomes.
+```json
+{
+  "oreConfig": [
+    {
+      "ore": "minecraft:lava",
+      "filler": "minecraft:sand",
+      "minY": 56,
+      "maxY": 64,
+      "maxVeinSize": 64,
+      "spawnRate": 10.0,
+      "biomeBlacklist": [],
+      "biomeWhitelist": ["desert"]
+    }
+  ]
+}
+```
+
+The example below will add glass blocks spawning in oak trees.
 ```json
 {
   "oreConfig": [
@@ -63,6 +64,7 @@ The example below will add huge lava pools to the surface of desert biomes.
 }
 ```
 
+The example below will add emerald blocks generating in **The End**. Since there is only `end_stone` spawning naturally in **The End** there is no need for a biome filter.
 ```json
 {
   "oreConfig": [
@@ -80,6 +82,7 @@ The example below will add huge lava pools to the surface of desert biomes.
 }
 ```
 
+The example below will add multiple ore blocks generating around the **The End** platform. Uses a biome filter cause air blocks are found everywhere.
 
 ```json
 {
@@ -127,6 +130,4 @@ The example below will add huge lava pools to the surface of desert biomes.
   ]
 }
 ```
-
-
-
+![img](https://i.imgur.com/MLNLUK8.png)
