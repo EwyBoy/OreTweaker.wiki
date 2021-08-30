@@ -1,4 +1,4 @@
-**# Custom Ore Generation using Ore-Tweaker
+# Custom Ore Generation using Ore-Tweaker
 
 ## Intro
 
