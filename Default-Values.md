@@ -9,7 +9,7 @@ The values for some ores are interpolated approximations of the math equations b
 The values are not perfect, but the world gen produced by these values are as close to vanilla ore generation as possible.
 
 Blocks marked with a `*` at the end like: `minecraft:lapis_ore`* are using interpolated approximations.
-This is due to the blocks using custom placement configs and distribution settings witch I did not bother coding in special cases for.
+This is due to the blocks using custom placement configs and distribution settings that are hard to replicate 100%.
 
 ### Stones:
 #### These are the values used for all the stones generating naturally underground in the overworld
