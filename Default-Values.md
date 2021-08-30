@@ -13,26 +13,29 @@ This is due to the blocks using custom placement configs and distribution settin
 
 ### Stones:
 #### These are the values used for all the stones generating naturally underground in the overworld
-| ore                        | minY | maxY | vein size | rate | filler            | blacklist | whitelist                                         |
-|----------------------------|------|------|-----------|------|-------------------|---------- |---------------------------------------------------|
-| `minecraft:dirt`           | 1    | 256  | 32        | 10   | `minecraft:stone` | :x:       | :x:                                               |
-| `minecraft:gravel`         | 1    | 256  |  8        |  8   | `minecraft:stone` | :x:       | :x:                                               |
-| `minecraft:granite`        | 1    |  80  | 32        | 10   | `minecraft:stone` | :x:       | :x:                                               |
-| `minecraft:diorite`        | 1    |  80  | 32        | 10   | `minecraft:stone` | :x:       | :x:                                               |
-| `minecraft:andesite`       | 1    |  80  | 32        | 10   | `minecraft:stone` | :x:       | :x:                                               |
-| `minecraft:infested_stone` | 1    |  64  |  8        |  7   | `minecraft:stone` | :x:       |```mountains wooded_mountains gravelly_mountains```|
+| ore                        | minY | maxY | vein size | rate | filler            | blacklist | whitelist |
+|----------------------------|------|------|-----------|------|-------------------|---------- |-----------|
+| `minecraft:dirt`           | 1    | 256  | 32        | 10   | `minecraft:stone` | :x:       | :x:       |
+| `minecraft:gravel`         | 1    | 256  |  8        |  8   | `minecraft:stone` | :x:       | :x:       |
+| `minecraft:granite`        | 1    |  80  | 32        | 10   | `minecraft:stone` | :x:       | :x:       |
+| `minecraft:diorite`        | 1    |  80  | 32        | 10   | `minecraft:stone` | :x:       | :x:       |
+| `minecraft:andesite`       | 1    |  80  | 32        | 10   | `minecraft:stone` | :x:       | :x:       |
+| `minecraft:infested_stone` | 1    |  64  |  8        |  7   | `minecraft:stone` | :x:       |`MOUNTAIN` |
+| `minecraft:tuff`           | 1    |  16  | 32        |  1   | `minecraft:stone` | :x:       | :x:       |
+| `minecraft:deepslate`      | 1    |  16  | 64        |  2   | `minecraft:stone` | :x:       | :x:       |
 
 ### Ores:
 #### These are the values used for all the ores generating naturally underground in the overworld
-| ore                      | minY | maxY | vein size | rate | filler            | blacklist | whitelist                                         |
-|------------------------- |------|------|-----------|------|-------------------|---------- |---------------------------------------------------|
-| `minecraft:coal_ore`     | 1    | 128  | 16        | 20   | `minecraft:stone` | :x:       | :x:                                               |
-| `minecraft:iron_ore`     | 1    |  64  |  8        | 20   | `minecraft:stone` | :x:       | :x:                                               |
-| `minecraft:gold_ore`     | 1    |  32  |  8        |  2   | `minecraft:stone` | :x:       | :x:                                               |
-| `minecraft:redstone_ore` | 1    |  16  |  7        |  8   | `minecraft:stone` | :x:       | :x:                                               |
-| `minecraft:lapis_ore`*   | 1    |  30  |  6        |  3   | `minecraft:stone` | :x:       | :x:                                               |
-| `minecraft:diamond_ore`  | 1    |  16  |  7        |  1   | `minecraft:stone` | :x:       | :x:                                               |
-| `minecraft:emerald_ore`* | 4    |  32  |  1        |  5   | `minecraft:stone` | :x:       |```mountains wooded_mountains gravelly_mountains```|
+| ore                      | minY | maxY | vein size | rate | filler            | blacklist | whitelist |
+|------------------------- |------|------|-----------|------|-------------------|---------- |-----------|
+| `minecraft:coal_ore`     | 1    | 128  | 16        | 20   | `minecraft:stone` | :x:       | :x:       |
+| `minecraft:iron_ore`     | 1    |  64  |  8        | 20   | `minecraft:stone` | :x:       | :x:       |
+| `minecraft:copper_ore`   | 1    |  96  |  9        |  6   | `minecraft:stone` | :x:       | :x:       |
+| `minecraft:gold_ore`     | 1    |  32  |  8        |  2   | `minecraft:stone` | :x:       | :x:       |
+| `minecraft:redstone_ore` | 1    |  16  |  7        |  8   | `minecraft:stone` | :x:       | :x:       |
+| `minecraft:lapis_ore`*   | 1    |  30  |  6        |  3   | `minecraft:stone` | :x:       | :x:       |
+| `minecraft:diamond_ore`  | 1    |  16  |  7        |  1   | `minecraft:stone` | :x:       | :x:       |
+| `minecraft:emerald_ore`* | 4    |  32  |  1        |  5   | `minecraft:stone` | :x:       |`MOUNTAIN` |
 
 ### Nether:
 #### These are the values used for all the stuff generating naturally in the nether
