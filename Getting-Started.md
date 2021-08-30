@@ -5,7 +5,10 @@
 * [Tweaking Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Tweaking-Ore-Generation)
 * [Custom Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation)
 
-### Understanding the json
+### Finding the json files
+Path: `../config/oretweaker/data/`
+
+### Understanding the json files
 
 #### Values:
 
