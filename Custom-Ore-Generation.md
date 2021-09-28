@@ -41,7 +41,7 @@ The example below will add huge lava pools to the surface of desert biomes.
       "maxVeinSize": 64,
       "spawnRate": 10.0,
       "biomeBlacklist": [],
-      "biomeWhitelist": ["DESERT"]
+      "biomeWhitelist": ["SANDY"]
     }
   ]
 }
