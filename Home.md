@@ -2,8 +2,8 @@
 
 Here you will be able to find information on how to configure and use the mod for the best possible experience.
 
-This wiki is written for Ore Tweaker 2.
-A Wiki for Ore Tweaker 3 is being worked on. Ask me on Discord if you need help with Ore Tweaker 3 for 1.18.
+**This wiki is written for Ore Tweaker 2.
+A Wiki for Ore Tweaker 3 is being worked on. Ask me on Discord if you need help with Ore Tweaker 3 for 1.18.**
 
 ## Ore Tweaker
 Ore Tweaker is a tool that lets you control a lot of aspects when it comes to ore generation in Minecraft.
