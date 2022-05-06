@@ -19,7 +19,7 @@ If you run into any problems while using Ore Tweaker or need help, check out the
 #### [Q&A](https://github.com/EwyBoy/OreTweaker/discussions/categories/q-a):
 Any questions you may have about Ore Tweaker can be answared [here](https://github.com/EwyBoy/OreTweaker/discussions/categories/q-a).
 
-#### [Ideas & Feature Requests]:
+#### [Ideas & Feature Requests](https://github.com/EwyBoy/OreTweaker/discussions/categories/ideas):
 Post your ideas and feature requests for Ore Tweaker [here](https://github.com/EwyBoy/OreTweaker/discussions/categories/ideas).
 
 #### [Announcements](https://github.com/EwyBoy/OreTweaker/discussions/categories/announcements):
