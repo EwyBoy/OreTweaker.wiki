@@ -14,7 +14,7 @@ Ore Tweaker is a tool that lets you control a lot of aspects when it comes to or
 3. [Make](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation) any block generate as an ore.
 
 #### [Discord](http://discord.gg/eAsSV8dXX2):
-If you run into any problems while using Ore Tweaker or need help, check out the [debugging page](https://github.com/EwyBoy/OreTweaker/wiki/Debugging) first, and if you can't resolve your problem ask me personally here in my [Discord](http://discord.gg/eAsSV8dXX2).
+If you run into any problems while using Ore Tweaker or need help, check out the [debugging page](https://github.com/EwyBoy/OreTweaker/wiki/Debugging) first, and if you can't resolve your problem ask in the [Q&A Discussions](https://github.com/EwyBoy/OreTweaker/discussions).
 
 #### [Q&A](https://github.com/EwyBoy/OreTweaker/discussions/categories/q-a):
 Any questions you may have about Ore Tweaker can be answared [here](https://github.com/EwyBoy/OreTweaker/discussions/categories/q-a).
