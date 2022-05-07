@@ -17,7 +17,7 @@ Ore Tweaker is a tool that lets you control a lot of aspects when it comes to or
 If you run into any problems while using Ore Tweaker or need help, check out the [debugging page](https://github.com/EwyBoy/OreTweaker/wiki/Debugging) first, and if you can't resolve your problem ask in the [Q&A Discussions](https://github.com/EwyBoy/OreTweaker/discussions).
 
 #### [Q&A](https://github.com/EwyBoy/OreTweaker/discussions/categories/q-a):
-Any questions you may have about Ore Tweaker can be answared [here](https://github.com/EwyBoy/OreTweaker/discussions/categories/q-a).
+Any questions you may have about Ore Tweaker can be answered [here](https://github.com/EwyBoy/OreTweaker/discussions/categories/q-a).
 
 #### [Ideas & Feature Requests](https://github.com/EwyBoy/OreTweaker/discussions/categories/ideas):
 Post your ideas and feature requests for Ore Tweaker [here](https://github.com/EwyBoy/OreTweaker/discussions/categories/ideas).
