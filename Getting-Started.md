@@ -34,7 +34,7 @@ Path: `../config/oretweaker/data/`
       "minY": 32,
       "maxY": 96,
       "maxVeinSize": 22,
-      "spawnRate": 16,
+      "spawnRate": 16.0,
       "biomeBlacklist": [],
       "biomeWhitelist": []
     }
