@@ -30,7 +30,7 @@ The example below will first disable both coal and iron ores normal world-genera
       "minY": 32,
       "maxY": 96,
       "maxVeinSize": 22,
-      "spawnRate": 16,
+      "spawnRate": 16.0,
       "biomeBlacklist": [],
       "biomeWhitelist": []
     }
