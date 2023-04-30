@@ -1,29 +1,21 @@
 # Debugging Ore-Tweaker
 
-## Figuring out the problem
+## Troubleshooting Ore Tweaker Issues
 
-There can be several reasons why Ore Tweaker does not work for you. This page will help you narrow it down, so you can
-get the problem fixed as fast as possible.
+If you're facing problems with Ore Tweaker, this section will guide you in identifying and resolving the issue as quickly as possible.
 
-### Cases:
+### Common Cases:
 
-1. You configured the mod but none of the custom world-gen you configured seems to work. Everything looks like default
-   Minecraft world gen.
+1. **Issue:** You have configured the mod, but none of the custom world generation settings seem to work. Everything appears to be using the default Minecraft world generation.
+   - **Possible Solution:** This problem is often caused by a syntax error in your `.json` file. Learn how to fix it by clicking [here](https://github.com/EwyBoy/OreTweaker/wiki/Validating-JSON-File).
 
-2. You configured the mod but some or one of the entries don't work. Example can't get clay to spawn as an ore.
+2. **Issue:** You have configured the mod, but some or one of the entries don't work. For example, clay doesn't spawn as an ore.
+   - **Possible Solution:** This issue may be due to an error or typo in one or more of your entries in the `.json` file. Find out how to fix it by clicking [here](https://github.com/EwyBoy/OreTweaker/wiki/Validating-JSON-File).
 
-3. The mod crashes during start-up or while generating a world.
+3. **Issue:** The mod crashes during startup or while generating a world.
+   - **Possible Solution:** If you encounter severe issues like crashes, it is recommended to create an issue report on the [OreTweaker GitHub repository](https://github.com/EwyBoy/OreTweaker/issues/new?assignees=EwyBoy&labels=bug&template=bug_report.md&title=%5BBug%5D+Relevant+title+here).
 
-### Solutions:
+### Need Further Assistance?
 
-1. You most likely have a syntax error in you're `.json` file. Check out how you can fix this by clicking
-   [here](https://github.com/EwyBoy/OreTweaker/wiki/Validating-JSON-File).
+If you require additional help or have further questions about using Ore Tweaker, you can join my [Discord](http://discord.gg/eAsSV8dXX2) server. Feel free to reach out to me personally for support and guidance.
 
-2. One or more of your entries in the `.json` file is has an error or typo. Check out how to fix it by
-   clicking [here](https://github.com/EwyBoy/OreTweaker/wiki/Validating-JSON-File).
-
-3. There is something terrible wrong. Create an issue report by clicking [here](https://github.com/EwyBoy/OreTweaker/issues/new?assignees=EwyBoy&labels=bug&template=bug_report.md&title=%5BBug%5D+Relevant+title+here).
-
-
-### For more help talk to me on [Discord](http://discord.gg/eAsSV8dXX2):
-If you run into any problems while using Ore Tweaker or need help, you can ask me personally here in my [Discord](http://discord.gg/eAsSV8dXX2).
