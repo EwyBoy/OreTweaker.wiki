@@ -11,26 +11,26 @@
 
 ### Information
 ### Ore Tweaker 2
-* [Templates](https://github.com/EwyBoy/OreTweaker/wiki/Templates)
-* [Default Values](https://github.com/EwyBoy/OreTweaker/wiki/Default-Values)
-* [Biome Filtering](https://github.com/EwyBoy/OreTweaker/wiki/Biome-Filtering)
+* [Templates](https://github.com/EwyBoy/OreTweaker/wiki/Templates-%7C-Ore-Tweaker-2)
+* [Default Values](https://github.com/EwyBoy/OreTweaker/wiki/Default-Values-%7C-Ore-Tweaker-2)
+* [Biome Filtering](https://github.com/EwyBoy/OreTweaker/wiki/Biome-Filtering-%7C-Ore-Tweaker-2)
 ### Ore Tweaker 3
-* [Templates](https://github.com/EwyBoy/OreTweaker/wiki/Templates)
-* [Default Values](https://github.com/EwyBoy/OreTweaker/wiki/Default-Values)
-* [Biome Filtering](https://github.com/EwyBoy/OreTweaker/wiki/Biome-Filtering)
+* [Templates](https://github.com/EwyBoy/OreTweaker/wiki/Templates-%7C-Ore-Tweaker-3)
+* [Default Values](https://github.com/EwyBoy/OreTweaker/wiki/Default-Values-%7C-Ore-Tweaker-3)
+* [Biome Filtering](https://github.com/EwyBoy/OreTweaker/wiki/Biome-Filtering-%7C-Ore-Tweaker-3)
 
 --------------------------------------------------------------------------------------------------------
 
 ### Configuring
 ### Ore Tweaker 2
-* [Disabling Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Disabling-Ore-Generation)
-* [Tweaking Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Tweaking-Ore-Generation)
-* [Custom Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation)
+* [Disabling Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Disabling-Ore-Generation-%7C-Ore-Tweaker-2)
+* [Tweaking Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Tweaking-Ore-Generation-%7C-Ore-Tweaker-2)
+* [Custom Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation-%7C-Ore-Tweaker-2)
 
 ### Ore Tweaker 3
-* [Disabling Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Disabling-Ore-Generation)
-* [Tweaking Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Tweaking-Ore-Generation)
-* [Custom Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation)
+* [Disabling Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Disabling-Ore-Generation-%7C-Ore-Tweaker-3)
+* [Tweaking Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Tweaking-Ore-Generation-%7C-Ore-Tweaker-3)
+* [Custom Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation-%7C-Ore-Tweaker-3)
 
 --------------------------------------------------------------------------------------------------------
 
