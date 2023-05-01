@@ -9,12 +9,12 @@
 
 --------------------------------------------------------------------------------------------------------
 
-## Information
-## Ore Tweaker 2
+### Information
+### Ore Tweaker 2
 * [Templates](https://github.com/EwyBoy/OreTweaker/wiki/Templates)
 * [Default Values](https://github.com/EwyBoy/OreTweaker/wiki/Default-Values)
 * [Biome Filtering](https://github.com/EwyBoy/OreTweaker/wiki/Biome-Filtering)
-## Ore Tweaker 3
+### Ore Tweaker 3
 * [Templates](https://github.com/EwyBoy/OreTweaker/wiki/Templates)
 * [Default Values](https://github.com/EwyBoy/OreTweaker/wiki/Default-Values)
 * [Biome Filtering](https://github.com/EwyBoy/OreTweaker/wiki/Biome-Filtering)
