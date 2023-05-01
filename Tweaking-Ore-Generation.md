@@ -2,15 +2,12 @@
 
 ## Intro
 
-Ore Tweaker has the option to let you "tweak" how ores spawn in the world. This is achieved by disabling the original ore-generation and replacing it with our own custom ore generation settings.
+Ore Tweaker has the option to let you tweak how ores spawn in the world. This is achieved by disabling the original ore-generation and replacing it with our own custom ore generation settings.
 
 ### Tweaking Modded Ores
 
 Ore Tweaker works with some mods that use the standard vanilla Minecraft ore generation like Thermal Expansion. Mods
 that use their own custom generation can not be tweaked by default.
-
-However, you can create a [Compatibility Request](https://github.com/EwyBoy/OreTweaker/issues/new?assignees=EwyBoy&labels=Compatibility+Request&template=compatibility-request.md&title=%5BCompatibility%5D+MOD-NAME) by clicking [here](https://github.com/EwyBoy/OreTweaker/issues/new?assignees=EwyBoy&labels=Compatibility+Request&template=compatibility-request.md&title=%5BCompatibility%5D+MOD-NAME)
-and I will attempt to hardcode a way into supporting to tweaking the ores from that mod.
 
 Most mods allow you to disable their world-gen in their own config files so if you can do it you can then add your own [Custom Ore-Generation](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation) by following this guide [here](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation).
 
