@@ -9,7 +9,7 @@
 
 --------------------------------------------------------------------------------------------------------
 
-#### Information
+## Information
 ### Ore Tweaker 2
 * [Templates](https://github.com/EwyBoy/OreTweaker/wiki/Templates)
 * [Default Values](https://github.com/EwyBoy/OreTweaker/wiki/Default-Values)
