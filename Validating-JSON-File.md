@@ -5,6 +5,7 @@ If you are experiencing issues with OreTweaker and none of the ore generation yo
 ## Error
 If the mod crashes with an error message: Malformed JSON its because the one of the files is not properly formatted.
 ![OreTweaker-Crash](https://user-images.githubusercontent.com/5883716/235466766-087aff0f-7b99-4d86-9503-9adf25830ef1.png)
+Follow the guide below and take note of the file name and line numbers displayed in the error message.
 
 ## How to Validate a JSON File:
 
