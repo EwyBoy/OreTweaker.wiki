@@ -1,6 +1,6 @@
 # Ore-Tweaker Default Values
 
-Default Values The following is some default settings for vanilla ore generation for each ore:
+Default Values The following is some default settings for vanilla ore generation for Minecraft 1.16 each ore:
 
 ## Default Values
 
