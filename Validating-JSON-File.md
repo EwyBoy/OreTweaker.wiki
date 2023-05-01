@@ -2,6 +2,10 @@
 
 If you are experiencing issues with OreTweaker and none of the ore generation you have configured seems to work, it is important to ensure that your JSON file is valid and properly configured. Small typos and syntax errors can occur, and they can be hard to spot. Below is a quick guide to help you identify and correct these mistakes.
 
+## Error
+If Ore Tweaker crashes with an error saying something about Malformed JSON its because the one of the files is not properly formatted.
+![OreTweaker-Crash](https://user-images.githubusercontent.com/5883716/235466766-087aff0f-7b99-4d86-9503-9adf25830ef1.png)
+
 ## How to Validate a JSON File:
 
 1. **Copy and paste your JSON file** into a JSON validator such as [jsonlint.com](https://jsonlint.com/). It will validate your JSON and highlight any issues in red text.
