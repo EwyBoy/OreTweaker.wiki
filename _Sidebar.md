@@ -23,13 +23,13 @@
 
 ### Configuring
 ### Ore Tweaker 2
-* [Disabling Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Disabling-Ore-Generation-%7C-Ore-Tweaker-2)
 * [Tweaking Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Tweaking-Ore-Generation-%7C-Ore-Tweaker-2)
+* [Disabling Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Disabling-Ore-Generation-%7C-Ore-Tweaker-2)
 * [Custom Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation-%7C-Ore-Tweaker-2)
 
 ### Ore Tweaker 3
-* [Disabling Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Disabling-Ore-Generation-%7C-Ore-Tweaker-3)
 * [Tweaking Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Tweaking-Ore-Generation-%7C-Ore-Tweaker-3)
+* [Disabling Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Disabling-Ore-Generation-%7C-Ore-Tweaker-3)
 * [Custom Ore Generation](https://github.com/EwyBoy/OreTweaker/wiki/Custom-Ore-Generation-%7C-Ore-Tweaker-3)
 
 --------------------------------------------------------------------------------------------------------
